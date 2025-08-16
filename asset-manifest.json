@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/memory-card-game/static/css/main.f68cbd63.css",
+    "main.js": "/memory-card-game/static/js/main.92ec643a.js",
+    "index.html": "/memory-card-game/index.html",
+    "main.f68cbd63.css.map": "/memory-card-game/static/css/main.f68cbd63.css.map",
+    "main.92ec643a.js.map": "/memory-card-game/static/js/main.92ec643a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f68cbd63.css",
+    "static/js/main.92ec643a.js"
+  ]
+}
